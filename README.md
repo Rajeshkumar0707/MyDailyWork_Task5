@@ -110,6 +110,11 @@ Used:
 
 ✅ Random Forest provided better overall performance.
 
+Dataset Information :
+
+Note:
+The dataset used in this project is the "Credit Card Fraud Detection" dataset available on Kaggle. Please download it separately and save it as creditcard.csv in the project directory.
+
 🧠 Conclusion :
 
  • This project demonstrates:
